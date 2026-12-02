@@ -1,38 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>For Amber</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bogus</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Hey Amber,</h1>
-    <p>I just wanted to say...</p>
-    <h2>I know you look beautiful today 💖(JOHN 6V35)</h2>
-  </div>
+<header>
+  <div class="top"><div class="crumb" id="crumb"></div><a class="logo" onclick="go('home')">BOGUS</a><button class="cartbtn" onclick="cart(1)">BAG<b id="cc">0</b></button></div>
+  <nav id="nav">
+    <button data-v="new">New In</button>
+    <button data-v="clothing" id="clb">Clothing</button>
+  </nav>
+  <div class="mega" id="mega"></div>
+</header>
+<main id="main"></main>
+<footer>
+  <div><h4>BOGUS</h4><p style="color:#bbb;line-height:1.7">Smart. African. Ambitious.<br><br>For events, collabs and promos, join the Bogus family below.</p><input id="em" type="email" placeholder="E-mail"><br><button class="btn" onclick="sendMail()">Send Email</button></div>
+  <div><h4>QUICKLINKS</h4><a>Socials</a>
+    <div class="soc"><a href="https://facebook.com/yourpage" target="_blank">Facebook</a><a href="https://instagram.com/yourpage" target="_blank">Instagram</a><a href="https://x.com/yourpage" target="_blank">X</a><a href="https://tiktok.com/@yourpage" target="_blank">TikTok</a></div>
+    <a onclick="policy('track')">Track my Order</a><a onclick="policy('return')">Log a Return</a><a onclick="policy('faq')">FAQ's</a></div>
+  <div><h4>POLICIES</h4><a onclick="policy('refund')">Refund Policy</a><a onclick="policy('ship')">Shipping Policy</a><a onclick="policy('terms')">Terms of Service</a><a onclick="policy('priv')">Privacy Policy</a></div>
+  <div><h4>COMPANY</h4><a onclick="policy('contact')">Contact us</a><p class="ct">hello@bogus.co.za<br>+27 11 000 0000<br>WhatsApp: +27 82 000 0000<br>12 Example Street, Sandton, Johannesburg</p><a onclick="policy('careers')">Careers</a><a onclick="policy('blog')">Blog</a></div>
+</footer>
+<div class="help"><span>Hi. Need any help?</span><button aria-label="Chat" onclick="toast('Chat coming soon')">&#9993;</button></div>
+<div class="ov" id="ov" onclick="cart(0)"></div>
+<aside class="drawer" id="drawer"><header><span>Your bag</span><button onclick="cart(0)">Close</button></header><div class="items" id="items"></div><div class="foot" id="cf"></div></aside>
+<div class="modal" id="modal" onclick="if(event.target==this)this.classList.remove('open')"><div class="mb"><button class="x" onclick="$('modal').classList.remove('open')">Close</button><div id="mbody"></div></div></div>
+<div class="toast" id="toast"></div>
 
-  <!-- Floating Hearts -->
-  <div class="hearts">
-    <div class="heart"></div>
-    <div class="heart"></div>
-    <div class="heart"></div>
-    <div class="heart"></div>
-    <div class="heart"></div>
-  </div>
-
-  <!-- Background Music -->
-  <audio id="bgMusic" autoplay loop>
-    <source src="favSong.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-  </audio>
-
-  <script>
-    const music = document.getElementById("bgMusic");
-    document.addEventListener("click", () => {
-      music.play();
-    });
-  </script>
+<script src="script.js"></script>
 </body>
 </html>
